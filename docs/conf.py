@@ -54,6 +54,7 @@ extensions = [
     "structuredquestion.structuredquestion",
     "textselect.textselect",
     "wordsearch.wordsearch",
+    "wordjumble.wordjumble",
 ]
 
 

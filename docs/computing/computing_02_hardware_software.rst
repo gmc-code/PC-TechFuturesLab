@@ -12,6 +12,49 @@ Key ideas
 * **System software** (operating system, utilities, drivers) runs the computer. **Application software** helps the user do a task.
 * Logins, biometrics, permissions, encryption, firewalls, antivirus, updates and backups all help keep data safe.
 
+Glossary
+---------
+
+.. glossary::
+   :sorted:
+
+   hardware
+      The physical parts of a computer: the parts you can touch.
+
+   software
+      The programs that run on the hardware. You cannot touch software.
+
+   storage
+      Long-term memory that keeps data even when the power is off, such as an SSD.
+
+   volatile
+      Describes memory, such as RAM, that is wiped when the power goes off.
+
+   binary
+      The system of 1s and 0s that computers use to store everything.
+
+   motherboard
+      The main circuit board that connects all the parts of a computer together.
+
+   driver
+      Software that lets the operating system talk to a piece of hardware, such as a printer.
+
+   encryption
+      Scrambling data so only someone with the right key can read it.
+
+Key vocab jumble
+-----------------
+
+.. wordjumble::
+   :tiles:
+   :keep-first:
+   :keep-last:
+   :letters: 2
+   :instructions: Each word keeps its first letter, but two other letters have been swapped. Type the correct spelling in the box, then press Check.
+
+   hardware software storage volatile
+   binary motherboard driver encryption
+
 Videos and links
 -----------------
 
@@ -273,6 +316,21 @@ Activity 4: Quick quiz
       [x] File permissions set by the operating system | Correct. Permissions control who can open or change files.
       [ ] A larger computer screen | A screen is output hardware.
       [ ] Faster RAM | Faster RAM improves speed, not security.
+
+Activity 5: Match the key words
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. gapfill::
+   :instructions: Choose the key word that matches each definition.
+
+   The system of 1s and 0s that computers use to store everything: @@binary|hardware|software|storage|volatile|motherboard|driver|encryption@@
+   The main circuit board that connects all the parts of a computer together: @@motherboard|hardware|software|storage|volatile|binary|driver|encryption@@
+   Describes memory, such as RAM, that is wiped when the power goes off: @@volatile|hardware|software|storage|binary|motherboard|driver|encryption@@
+   The physical parts of a computer: the parts you can touch: @@hardware|software|storage|volatile|binary|motherboard|driver|encryption@@
+   Software that lets the operating system talk to a piece of hardware, such as a printer: @@driver|hardware|software|storage|volatile|binary|motherboard|encryption@@
+   Long-term memory that keeps data even when the power is off, such as an SSD: @@storage|hardware|software|volatile|binary|motherboard|driver|encryption@@
+   Scrambling data so only someone with the right key can read it: @@encryption|hardware|software|storage|volatile|binary|motherboard|driver@@
+   The programs that run on the hardware. You cannot touch software: @@software|hardware|storage|volatile|binary|motherboard|driver|encryption@@
 
 Challenge: spec check
 ----------------------

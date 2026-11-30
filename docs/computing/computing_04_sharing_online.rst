@@ -12,6 +12,49 @@ Key ideas
 * Australian laws include the Social Media Minimum Age (under 16s), the Online Safety Act, the Privacy Act, the Copyright Act and the Criminal Code.
 * If something goes wrong, tell a trusted adult, keep evidence, block and report, and contact eSafety or Kids Helpline.
 
+Glossary
+---------
+
+.. glossary::
+   :sorted:
+
+   digital footprint
+      The trail you leave online: your posts, photos, comments, likes, accounts and searches.
+
+   purposeful sharing
+      Thinking about why you are sharing, who will see it and what could happen before you post.
+
+   personal information
+      Any information that identifies you or could be used to work out who you are.
+
+   private
+      Information you should never share online, such as your home address, passwords and live location.
+
+   jigsaw
+      When small, harmless posts are joined together to reveal a lot about you.
+
+   identity theft
+      Using someone's personal details to pretend to be them, for example to open accounts.
+
+   doxxing
+      Publishing someone's personal details online to harass them. It is a crime.
+
+   copyright
+      The law that says photos, music, videos and writing belong to the person who made them.
+
+Key vocab jumble
+-----------------
+
+.. wordjumble::
+   :tiles:
+   :keep-first:
+   :keep-last:
+   :letters: 2
+   :instructions: Each word keeps its first letter, but two other letters have been swapped. Type the correct spelling in the box, then press Check.
+
+   footprint purposeful personal private
+   jigsaw identity doxxing copyright
+
 Videos and links
 -----------------
 
@@ -235,6 +278,21 @@ Activity 4: Quiz
       [x] Ask them to take it down, and talk to a trusted adult if they do not | Correct. Most problems can be fixed this way. If it is serious, report it.
       [ ] Delete your own account | You should not have to leave because of someone else's behaviour.
       [ ] Ignore it forever | It is better to ask for it to be removed and get help.
+
+Activity 5: Match the key words
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. gapfill::
+   :instructions: Choose the key word that matches each definition.
+
+   Publishing someone's personal details online to harass them. It is a crime: @@doxxing|digital footprint|purposeful sharing|personal information|private|jigsaw|identity theft|copyright@@
+   Any information that identifies you or could be used to work out who you are: @@personal information|digital footprint|purposeful sharing|private|jigsaw|identity theft|doxxing|copyright@@
+   When small, harmless posts are joined together to reveal a lot about you: @@jigsaw|digital footprint|purposeful sharing|personal information|private|identity theft|doxxing|copyright@@
+   Using someone's personal details to pretend to be them, for example to open accounts: @@identity theft|digital footprint|purposeful sharing|personal information|private|jigsaw|doxxing|copyright@@
+   The trail you leave online: your posts, photos, comments, likes, accounts and searches: @@digital footprint|purposeful sharing|personal information|private|jigsaw|identity theft|doxxing|copyright@@
+   Information you should never share online, such as your home address, passwords and live location: @@private|digital footprint|purposeful sharing|personal information|jigsaw|identity theft|doxxing|copyright@@
+   The law that says photos, music, videos and writing belong to the person who made them: @@copyright|digital footprint|purposeful sharing|personal information|private|jigsaw|identity theft|doxxing@@
+   Thinking about why you are sharing, who will see it and what could happen before you post: @@purposeful sharing|digital footprint|personal information|private|jigsaw|identity theft|doxxing|copyright@@
 
 Challenge: privacy audit
 -------------------------

@@ -72,11 +72,3 @@ TechFuturesLab actiities.
     python/python_assessment_eportfolio.rst
     python/python_assessment_gui_project.rst
 
-
-.. toctree::
-    :maxdepth: 2
-    :caption: Christmas activities:
-
-    christmas/christmas_thaumatropes.rst
-    christmas/christmas_flipbook.rst
-    christmas/christmas_scene.rst

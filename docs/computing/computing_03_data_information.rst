@@ -11,6 +11,49 @@ Key ideas
 * If wrong data goes in, wrong information comes out: **garbage in, garbage out**.
 * Information systems help people communicate across distance and time, for example video calls, messaging, email and emergency alerts.
 
+Glossary
+---------
+
+.. glossary::
+   :sorted:
+
+   data
+      Raw facts and figures, such as numbers, words, pictures or sounds.
+
+   information
+      Data that has been processed so that it has meaning and is useful.
+
+   processes
+      The steps that turn data into information: collecting, storing, sorting, calculating and sharing.
+
+   people
+      The users of an information system and the people who build and run it.
+
+   database
+      An organised store of data on a computer, such as saved weather readings.
+
+   garbage in, garbage out
+      If wrong data goes into a system, the information that comes out will be wrong too.
+
+   network
+      Computers connected together so they can share data.
+
+   communicate
+      To share information with other people, for example by video call, message or email.
+
+Key vocab jumble
+-----------------
+
+.. wordjumble::
+   :tiles:
+   :keep-first:
+   :keep-last:
+   :letters: 2
+   :instructions: Each word keeps its first letter, but two other letters have been swapped. Type the correct spelling in the box, then press Check.
+
+   data information processes people
+   database garbage network communicate
+
 Videos and links
 -----------------
 
@@ -203,6 +246,21 @@ Activity 4: Quiz
       [ ] Processes | Processes turn data into information.
       [x] Profits | Correct. Profit is not one of the four parts.
       [ ] Digital systems | Hardware, software and networks are the digital systems.
+
+Activity 5: Match the key words
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. gapfill::
+   :instructions: Choose the key word that matches each definition.
+
+   The steps that turn data into information: collecting, storing, sorting, calculating and sharing: @@processes|data|information|people|database|garbage in, garbage out|network|communicate@@
+   Data that has been processed so that it has meaning and is useful: @@information|data|processes|people|database|garbage in, garbage out|network|communicate@@
+   Computers connected together so they can share data: @@network|data|information|processes|people|database|garbage in, garbage out|communicate@@
+   To share information with other people, for example by video call, message or email: @@communicate|data|information|processes|people|database|garbage in, garbage out|network@@
+   The users of an information system and the people who build and run it: @@people|data|information|processes|database|garbage in, garbage out|network|communicate@@
+   If wrong data goes into a system, the information that comes out will be wrong too: @@garbage in, garbage out|data|information|processes|people|database|network|communicate@@
+   An organised store of data on a computer, such as saved weather readings: @@database|data|information|processes|people|garbage in, garbage out|network|communicate@@
+   Raw facts and figures, such as numbers, words, pictures or sounds: @@data|information|processes|people|database|garbage in, garbage out|network|communicate@@
 
 Challenge: app detective
 -------------------------

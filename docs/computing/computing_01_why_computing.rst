@@ -12,6 +12,49 @@ Key ideas
 * Almost every industry needs IT skills, for example software developer, cybersecurity analyst, data scientist and AI engineer.
 * Pathways into IT include school subjects, TAFE, university and on-the-job traineeships.
 
+Glossary
+---------
+
+.. glossary::
+   :sorted:
+
+   computer
+      Any device that takes in data, processes it, stores it and gives out a result.
+
+   program
+      A set of instructions that tells a computer what to do.
+
+   programmer
+      A person who writes programs.
+
+   coding
+      Another word for programming: writing instructions for a computer.
+
+   language
+      A set of words and rules for writing programs, such as Python, JavaScript or Scratch.
+
+   Python
+      A popular programming language, used for the example program on this page.
+
+   debugging
+      Finding and fixing mistakes in a program.
+
+   cybersecurity
+      Protecting computer systems and data from attacks.
+
+Key vocab jumble
+-----------------
+
+.. wordjumble::
+   :tiles:
+   :keep-first:
+   :keep-last:
+   :letters: 2
+   :instructions: Each word keeps its first letter, but two other letters have been swapped. Type the correct spelling in the box, then press Check.
+
+   computer program programmer coding
+   language python debugging cybersecurity
+
 Videos and links
 -----------------
 
@@ -230,6 +273,21 @@ to find out:
 
 Good places to start: the **Your Career** and **Grok Academy** links in
 `Videos and links`_ at the top of this page. (Start the Grok course this week.)
+
+Activity 5: Match the key words
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. gapfill::
+   :instructions: Choose the key word that matches each definition.
+
+   A person who writes programs: @@programmer|computer|program|coding|language|Python|debugging|cybersecurity@@
+   A set of instructions that tells a computer what to do: @@program|computer|programmer|coding|language|Python|debugging|cybersecurity@@
+   Any device that takes in data, processes it, stores it and gives out a result: @@computer|program|programmer|coding|language|Python|debugging|cybersecurity@@
+   A set of words and rules for writing programs, such as Python, JavaScript or Scratch: @@language|computer|program|programmer|coding|Python|debugging|cybersecurity@@
+   A popular programming language, used for the example program on this page: @@Python|computer|program|programmer|coding|language|debugging|cybersecurity@@
+   Another word for programming: writing instructions for a computer: @@coding|computer|program|programmer|language|Python|debugging|cybersecurity@@
+   Finding and fixing mistakes in a program: @@debugging|computer|program|programmer|coding|language|Python|cybersecurity@@
+   Protecting computer systems and data from attacks: @@cybersecurity|computer|program|programmer|coding|language|Python|debugging@@
 
 Challenge
 ----------

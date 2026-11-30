@@ -11,6 +11,49 @@ Key ideas
 * From good to best: SMS code → authenticator app → push notification → passkey or security key.
 * Turn MFA on in **Settings → Security**, starting with email and banking, and keep your **backup codes** somewhere safe and offline.
 
+Glossary
+---------
+
+.. glossary::
+   :sorted:
+
+   authentication
+      Proving you are who you say you are.
+
+   factor
+      One piece of proof when you log in: something you know, have or are.
+
+   biometrics
+      Using part of your body, such as your face or voice, to prove who you are.
+
+   fingerprint
+      A biometric factor read by a sensor on many phones and laptops.
+
+   authenticator app
+      An app on your phone that makes a new 6-digit code every 30 seconds.
+
+   push notification
+      A message on your phone asking "Is this you trying to log in?"
+
+   passkey
+      The strongest login option. Your device proves who you are using encryption, and it cannot be phished.
+
+   backup codes
+      Codes, kept somewhere safe and offline, that let you log in if you lose your phone.
+
+Key vocab jumble
+-----------------
+
+.. wordjumble::
+   :tiles:
+   :keep-first:
+   :keep-last:
+   :letters: 2
+   :instructions: Each word keeps its first letter, but two other letters have been swapped. Type the correct spelling in the box, then press Check.
+
+   authentication factor biometrics fingerprint
+   authenticator notification passkey backup
+
 Videos and links
 -----------------
 
@@ -222,6 +265,21 @@ Activity 4: Quiz
       [ ] Security question | A security question is not even a second type of factor.
       [x] Passkey or physical security key | Correct. It uses encryption and only works on the real website.
       [ ] Emailed code | If your email is hacked, the code is too.
+
+Activity 5: Match the key words
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. gapfill::
+   :instructions: Choose the key word that matches each definition.
+
+   The strongest login option. Your device proves who you are using encryption, and it cannot be phished: @@passkey|authentication|factor|biometrics|fingerprint|authenticator app|push notification|backup codes@@
+   Codes, kept somewhere safe and offline, that let you log in if you lose your phone: @@backup codes|authentication|factor|biometrics|fingerprint|authenticator app|push notification|passkey@@
+   A biometric factor read by a sensor on many phones and laptops: @@fingerprint|authentication|factor|biometrics|authenticator app|push notification|passkey|backup codes@@
+   An app on your phone that makes a new 6-digit code every 30 seconds: @@authenticator app|authentication|factor|biometrics|fingerprint|push notification|passkey|backup codes@@
+   Proving you are who you say you are: @@authentication|factor|biometrics|fingerprint|authenticator app|push notification|passkey|backup codes@@
+   One piece of proof when you log in: something you know, have or are: @@factor|authentication|biometrics|fingerprint|authenticator app|push notification|passkey|backup codes@@
+   Using part of your body, such as your face or voice, to prove who you are: @@biometrics|authentication|factor|fingerprint|authenticator app|push notification|passkey|backup codes@@
+   A message on your phone asking "Is this you trying to log in?": @@push notification|authentication|factor|biometrics|fingerprint|authenticator app|passkey|backup codes@@
 
 Challenge
 ----------

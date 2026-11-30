@@ -12,6 +12,49 @@ Key ideas
 * A **password manager** stores all your passwords in an encrypted vault, unlocked by one strong passphrase.
 * Protect your email account first, because it can be used to reset all your other passwords.
 
+Glossary
+---------
+
+.. glossary::
+   :sorted:
+
+   passphrase
+      A password made of four or more random words.
+
+   unique
+      Different for every account, so one leaked password cannot unlock the others.
+
+   unpredictable
+      Made of random, unrelated words, not a sentence, song lyric or famous quote.
+
+   length
+      The number of characters in a password. It matters more than complexity.
+
+   dictionary attack
+      A computer trying millions of common words and passwords, including swaps like P@ssw0rd.
+
+   credential stuffing
+      Trying an email and password stolen from one website on lots of other websites.
+
+   password manager
+      An app that stores all your passwords and is unlocked by one strong passphrase.
+
+   vault
+      The encrypted store inside a password manager where your passwords are kept.
+
+Key vocab jumble
+-----------------
+
+.. wordjumble::
+   :tiles:
+   :keep-first:
+   :keep-last:
+   :letters: 2
+   :instructions: Each word keeps its first letter, but two other letters have been swapped. Type the correct spelling in the box, then press Check.
+
+   passphrase unique unpredictable length
+   dictionary stuffing manager vault
+
 Videos and links
 -----------------
 
@@ -225,6 +268,21 @@ Activity 3: Name the attack
       [ ] twinkle twinkle little star | It is a famous song lyric.
       [x] walrus candle denim orbit | Correct. Four random words, more than 15 characters.
       [ ] cat dog | Too short and only two words.
+
+Activity 4: Match the key words
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. gapfill::
+   :instructions: Choose the key word that matches each definition.
+
+   The encrypted store inside a password manager where your passwords are kept: @@vault|passphrase|unique|unpredictable|length|dictionary attack|credential stuffing|password manager@@
+   Made of random, unrelated words, not a sentence, song lyric or famous quote: @@unpredictable|passphrase|unique|length|dictionary attack|credential stuffing|password manager|vault@@
+   Different for every account, so one leaked password cannot unlock the others: @@unique|passphrase|unpredictable|length|dictionary attack|credential stuffing|password manager|vault@@
+   A password made of four or more random words: @@passphrase|unique|unpredictable|length|dictionary attack|credential stuffing|password manager|vault@@
+   A computer trying millions of common words and passwords, including swaps like P@ssw0rd: @@dictionary attack|passphrase|unique|unpredictable|length|credential stuffing|password manager|vault@@
+   An app that stores all your passwords and is unlocked by one strong passphrase: @@password manager|passphrase|unique|unpredictable|length|dictionary attack|credential stuffing|vault@@
+   Trying an email and password stolen from one website on lots of other websites: @@credential stuffing|passphrase|unique|unpredictable|length|dictionary attack|password manager|vault@@
+   The number of characters in a password. It matters more than complexity: @@length|passphrase|unique|unpredictable|dictionary attack|credential stuffing|password manager|vault@@
 
 Challenge
 ----------

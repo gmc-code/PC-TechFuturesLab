@@ -12,6 +12,49 @@ Key ideas
 * Other threats include malware, viruses, ransomware, spyware, trojans, account takeover, fake shops and identity theft.
 * Report scams to **Scamwatch**, cybercrime to **ReportCyber**, identity theft to **IDCARE** and cyberbullying to **eSafety**.
 
+Glossary
+---------
+
+.. glossary::
+   :sorted:
+
+   phishing
+      A fake message pretending to be from a trusted organisation, sent to steal your details.
+
+   quishing
+      Phishing using a QR code that takes you to a fake website.
+
+   scam
+      A trick to steal your money or personal information.
+
+   malware
+      The general name for any software designed to cause harm.
+
+   virus
+      Malware that attaches to files and spreads when they are shared.
+
+   urgency
+      A warning sign: the message pressures you to act fast, for example "Your account will be closed in 24 hours!"
+
+   account takeover
+      When an attacker logs in as you, often to scam your friends.
+
+   Scamwatch
+      The Australian Government website where you report scams.
+
+Key vocab jumble
+-----------------
+
+.. wordjumble::
+   :tiles:
+   :keep-first:
+   :keep-last:
+   :letters: 2
+   :instructions: Each word keeps its first letter, but two other letters have been swapped. Type the correct spelling in the box, then press Check.
+
+   phishing quishing scam malware
+   virus urgency takeover scamwatch
+
 Videos and links
 -----------------
 
@@ -241,6 +284,21 @@ Activity 4: Flash quiz
    The three Scamwatch steps | Stop. Check. Protect.
    Where to report a scam in Australia | Scamwatch
    Where to report cybercrime to police | ReportCyber
+
+Activity 5: Match the key words
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. gapfill::
+   :instructions: Choose the key word that matches each definition.
+
+   A trick to steal your money or personal information: @@scam|phishing|quishing|malware|virus|urgency|account takeover|Scamwatch@@
+   When an attacker logs in as you, often to scam your friends: @@account takeover|phishing|quishing|scam|malware|virus|urgency|Scamwatch@@
+   A fake message pretending to be from a trusted organisation, sent to steal your details: @@phishing|quishing|scam|malware|virus|urgency|account takeover|Scamwatch@@
+   Phishing using a QR code that takes you to a fake website: @@quishing|phishing|scam|malware|virus|urgency|account takeover|Scamwatch@@
+   The general name for any software designed to cause harm: @@malware|phishing|quishing|scam|virus|urgency|account takeover|Scamwatch@@
+   Malware that attaches to files and spreads when they are shared: @@virus|phishing|quishing|scam|malware|urgency|account takeover|Scamwatch@@
+   A warning sign: the message pressures you to act fast, for example "Your account will be closed in 24 hours!": @@urgency|phishing|quishing|scam|malware|virus|account takeover|Scamwatch@@
+   The Australian Government website where you report scams: @@Scamwatch|phishing|quishing|scam|malware|virus|urgency|account takeover@@
 
 Challenge: make your own (harmless) phish
 ------------------------------------------
