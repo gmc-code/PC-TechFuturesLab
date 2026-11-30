@@ -2,6 +2,27 @@
 5. Passwords and passphrases
 ====================================
 
+Key ideas
+----------
+
+* Attackers get passwords by guessing, brute force, dictionary attacks, credential stuffing, phishing and shoulder surfing.
+* A **passphrase** is four or more random words. The ACSC says it should be **long** (15+ characters), **unpredictable** and **unique**.
+* **Length beats complexity**: every extra character multiplies the number of guesses an attacker needs.
+* Never reuse passwords. One leaked password can unlock other accounts (credential stuffing).
+* A **password manager** stores all your passwords in an encrypted vault, unlocked by one strong passphrase.
+* Protect your email account first, because it can be used to reset all your other passwords.
+
+Videos and links
+-----------------
+
+Watch
+~~~~~~
+
+* `What are Passphrases and How Can They Protect You From Hackers (Miles IT, 2:15) <https://www.youtube.com/watch?v=XIySPpFHJCo>`_
+* `Create a strong password (Get Cyber Safe, Government of Canada, 2:50) <https://www.youtube.com/watch?v=YeUFL3GTFT0>`_
+* `How to Make Strong Passwords! (CISA, US Government, 1:01) <https://www.youtube.com/watch?v=XXrbut5xRbE>`_
+* `Here's why you should stop memorizing your passwords (Vox, 3:13) <https://www.youtube.com/watch?v=xHSnHj-zKF4>`_
+
 Learning intentions
 --------------------
 
@@ -129,6 +150,7 @@ Other good habits
 * Log out of shared computers.
 * Change your password straight away if you think someone knows it.
 * Turn on **multi-factor authentication** (next lesson).
+
 
 Activities
 -----------

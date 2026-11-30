@@ -77,8 +77,9 @@ Stage 3: Sit the test
 What to submit
 ---------------
 
-* The completed online test (submitted through the link your teacher gives you).
 * Your Grok summary notes as a powerpoint presentation.
+* The completed test.
+
 
 ----
 

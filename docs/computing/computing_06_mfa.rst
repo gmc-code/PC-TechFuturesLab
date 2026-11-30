@@ -2,6 +2,32 @@
 6. Multi-factor authentication
 ====================================
 
+Key ideas
+----------
+
+* **Authentication** means proving you are who you say you are.
+* There are three types of factor: something you **know** (passphrase, PIN), something you **have** (phone, security key) and something you **are** (fingerprint, face).
+* **Multi-factor authentication (MFA)** needs two or more **different types** of factor. Two passwords is **not** MFA.
+* From good to best: SMS code → authenticator app → push notification → passkey or security key.
+* Turn MFA on in **Settings → Security**, starting with email and banking, and keep your **backup codes** somewhere safe and offline.
+
+Videos and links
+-----------------
+
+Watch
+~~~~~~
+
+* `Two Factor Authentication Explained (Common Craft, 2:55) <https://www.youtube.com/watch?v=sPxAHV3P4IU>`_
+* `Multi-factor Authentication - Cyber Safety Series (CYBER.ORG, 2:48) <https://www.youtube.com/watch?v=-mdIH67HKqk>`_
+* `Make Your Accounts Safer with Multifactor Authentication (CISA, US Government, 1:42) <https://www.youtube.com/watch?v=XIlF2qkav5c>`_
+* `What is a passkey - and is it the future of online security? (BBC News, 2:36) <https://www.youtube.com/watch?v=lf5L_1oqHDs>`_
+* `Why You Should Turn On Two Factor Authentication (Tom Scott, 8:12) <https://www.youtube.com/watch?v=hGRii5f_uSc>`_
+
+Useful links
+~~~~~~~~~~~~~
+
+* `ACSC: Set up multi-factor authentication <https://www.cyber.gov.au/publication/personal-cyber-security-handbook/set-up-multi-factor-authentication>`_
+
 Learning intentions
 --------------------
 
@@ -102,12 +128,6 @@ Turn on MFA first for your **most important accounts**: email, banking and anyth
 details. The ACSC also recommends turning on automatic **software updates**, because updates fix security
 holes that attackers use.
 
-Watch
-~~~~~~
-
-* `Multi-factor authentication (ACSC video on Vimeo) <https://vimeo.com/818551251>`_
-* `Passphrases (ACSC video on Vimeo) <https://vimeo.com/818553453>`_
-* `ACSC: Turn on multi-factor authentication <https://www.cyber.gov.au/learn-basics/explore-basics/mfa>`_
 
 Activities
 -----------

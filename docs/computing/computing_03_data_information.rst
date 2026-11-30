@@ -2,6 +2,25 @@
 3. Data, information and communication
 ======================================
 
+Key ideas
+----------
+
+* **Data** is raw facts and figures. **Information** is data that has been processed so it has meaning and is useful.
+* Apps collect, store and process data, then present information that helps users make decisions.
+* An **information system** has four parts: **people**, **data**, **processes** and **digital systems**.
+* If wrong data goes in, wrong information comes out: **garbage in, garbage out**.
+* Information systems help people communicate across distance and time, for example video calls, messaging, email and emergency alerts.
+
+Videos and links
+-----------------
+
+Watch
+~~~~~~
+
+* `How Computers Work: Binary & Data (Code.org, 5:59) <https://www.youtube.com/watch?v=USCBCmwMCDA>`_
+* `What is the Internet? (Code.org, 3:45) <https://www.youtube.com/watch?v=Dxcc6ycZ73M>`_
+* `The Internet: Wires, Cables & Wifi (Code.org, 6:42) <https://www.youtube.com/watch?v=ZhEf7e4kopM>`_
+
 Learning intentions
 --------------------
 
@@ -103,6 +122,7 @@ Information systems help people **communicate** across distance and time.
 
    A computer can be a phone, a camera, a TV and a post office all at once. Before smartphones, people
    needed a separate device for each of these jobs.
+
 
 Activities
 -----------

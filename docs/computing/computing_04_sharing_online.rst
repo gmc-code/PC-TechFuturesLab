@@ -2,6 +2,34 @@
 4. Sharing online and the law
 ==========================================
 
+Key ideas
+----------
+
+* **Purposeful sharing** means thinking about why you are sharing, who will see it and what could happen. Use **THINK**: true, helpful, inspiring, necessary, kind.
+* Your **digital footprint** is the trail you leave online. It can last for years.
+* Sort personal information into **safe to share**, **share with care** and **keep private** (address, phone, school and uniform, passwords, live location).
+* Small harmless posts can be joined like a **jigsaw** to steal identities, guess passwords, write convincing scams or find where you are.
+* Australian laws include the Social Media Minimum Age (under 16s), the Online Safety Act, the Privacy Act, the Copyright Act and the Criminal Code.
+* If something goes wrong, tell a trusted adult, keep evidence, block and report, and contact eSafety or Kids Helpline.
+
+Videos and links
+-----------------
+
+Watch
+~~~~~~
+
+* `What's in Your Digital Footprint? (Common Sense Education, 1:08) <https://www.youtube.com/watch?v=4P_gj3oRn8s>`_
+* `Private and Personal Information (Common Sense Education, 1:37) <https://www.youtube.com/watch?v=MjPpG2e71Ec>`_
+* `Teen Voices: Oversharing and Your Digital Footprint (Common Sense Education, 3:35) <https://www.youtube.com/watch?v=ottnH427Fr8>`_
+* `Pause Before You Post (Data Protection Commission Ireland, 0:40) <https://www.youtube.com/watch?v=4QL1FmBaof8>`_
+* `Think Before You Share (Google, 1:29) <https://www.youtube.com/watch?v=BcdZm3WAF4A>`_
+
+Useful links
+~~~~~~~~~~~~~
+
+* `Report online harm (eSafety Commissioner) <https://www.esafety.gov.au/report>`_
+* `Kids Helpline <https://kidshelpline.com.au/>`_: 1800 55 1800 (free, any time)
+
 Learning intentions
 --------------------
 
@@ -130,6 +158,7 @@ fines or even criminal charges.
    * Block and report the account on the platform.
    * Report serious cyberbullying or image-based abuse to `eSafety <https://www.esafety.gov.au/report>`_.
    * For support, contact `Kids Helpline <https://kidshelpline.com.au/>`_ on 1800 55 1800 (free, any time).
+
 
 Activities
 -----------

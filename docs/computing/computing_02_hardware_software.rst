@@ -2,6 +2,26 @@
 2. Hardware and software
 ====================================
 
+Key ideas
+----------
+
+* **Hardware** is the physical parts you can touch. **Software** is the programs (instructions) that run on it.
+* Computers follow the **input → process → output** model, with **storage** to keep data for later and **communication** hardware to connect to other computers.
+* The **CPU** carries out instructions. **RAM** is fast, short-term memory that is wiped when the power goes off (volatile). **Storage** keeps data when the power is off (non-volatile).
+* Data is stored in **binary**: 8 bits = 1 byte, then KB → MB → GB → TB (about 1000 times bigger each step).
+* **System software** (operating system, utilities, drivers) runs the computer. **Application software** helps the user do a task.
+* Logins, biometrics, permissions, encryption, firewalls, antivirus, updates and backups all help keep data safe.
+
+Videos and links
+-----------------
+
+Watch
+~~~~~~
+
+* `Hardware vs. Software: Computer Science Basics (GCFGlobal LearnFree, 1:52) <https://www.youtube.com/watch?v=vG_qmtdBPTU>`_
+* `How Computers Work: CPU, Memory, Input & Output (Code.org, 4:17) <https://www.youtube.com/watch?v=DKGZlaPlVLY>`_
+* `How Computers Work: Binary & Data (Code.org, 5:59) <https://www.youtube.com/watch?v=USCBCmwMCDA>`_
+
 Learning intentions
 --------------------
 
@@ -158,6 +178,7 @@ of cybersecurity.
    * - Backups
      - Copies of data on another drive or in the cloud, so data can be recovered if it is lost,
        stolen or locked by ransomware.
+
 
 Activities
 -----------

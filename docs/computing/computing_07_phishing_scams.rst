@@ -2,6 +2,37 @@
 7. Phishing, scams and cyber threats
 ====================================
 
+Key ideas
+----------
+
+* A **scam** is a trick to steal your money or personal information. Phishing is the scam reported most often to Scamwatch.
+* **Phishing** is a fake message pretending to be from a trusted organisation. Types: phishing (email), smishing (SMS), vishing (voice), spear phishing (targeted) and quishing (QR code).
+* Warning signs: urgency or threats, too good to be true, requests for passwords or codes, strange sender addresses, links that do not match, generic greetings and unusual payment requests.
+* Follow **Stop. Check. Protect.** Do not rush; contact the organisation using details **you** look up; act quickly if something goes wrong.
+* Other threats include malware, viruses, ransomware, spyware, trojans, account takeover, fake shops and identity theft.
+* Report scams to **Scamwatch**, cybercrime to **ReportCyber**, identity theft to **IDCARE** and cyberbullying to **eSafety**.
+
+Videos and links
+-----------------
+
+Watch
+~~~~~~
+
+* `What Is Phishing? And How to Avoid the Bait (iluli by Mike Lamb, 4:21) <https://www.youtube.com/watch?v=XsOWczwRVuc>`_
+* `How to spot an SMS Phishing Scam (Australia Post, 1:41) <https://www.youtube.com/watch?v=7h_tRig3vEw>`_
+* `How to Avoid Phishing! (CISA, US Government, 1:01) <https://www.youtube.com/watch?v=sg0kQYvTlnc>`_
+* `Identifying and reporting scams (Services Australia, 1:23) <https://www.youtube.com/watch?v=J5UjxmV9yQ4>`_
+* `Cybersecurity: Crash Course Computer Science #31 (CrashCourse, 12:29) <https://www.youtube.com/watch?v=bPVaOlJ6ln0>`_
+
+Useful links
+~~~~~~~~~~~~~
+
+* `Be Secure quiz from eSafety <https://www.esafety.gov.au/educators/classroom-resources/be-secure/quiz>`_
+* `Report a scam (Scamwatch) <https://www.scamwatch.gov.au/report-a-scam>`_
+* `Report cybercrime to police (ReportCyber) <https://www.cyber.gov.au/submit-a-report>`_
+* `Identity theft support (IDCARE) <https://www.idcare.org/>`_: 1800 595 160
+* `Report cyberbullying or image-based abuse (eSafety) <https://www.esafety.gov.au/report>`_
+
 Learning intentions
 --------------------
 
@@ -135,16 +166,10 @@ If something goes wrong
 #. **Report it:**
 
    * Scams: `Scamwatch <https://www.scamwatch.gov.au/report-a-scam>`_
-   * Cybercrime (to police): `ReportCyber <https://www.cyber.gov.au/report-and-recover/report>`_
+   * Cybercrime (to police): `ReportCyber <https://www.cyber.gov.au/submit-a-report>`_
    * Identity theft support: `IDCARE <https://www.idcare.org/>`_ on 1800 595 160
    * Cyberbullying or image-based abuse: `eSafety <https://www.esafety.gov.au/report>`_
 
-Watch
-~~~~~~
-
-* `Cyber threats (ACSC video on Vimeo) <https://vimeo.com/818550687>`_
-* `Cybersecurity: Crash Course Computer Science #31 <https://www.youtube.com/watch?v=bPVaOlJ6ln0>`_
-* Try the `Be Secure quiz from eSafety <https://www.esafety.gov.au/educators/classroom-resources/be-secure/quiz>`_
 
 Activities
 -----------

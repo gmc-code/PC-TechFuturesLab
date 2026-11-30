@@ -2,6 +2,31 @@
 1. Why computing matters
 ====================================
 
+Key ideas
+----------
+
+* A **computer** is any device that takes in data, processes it, stores it and gives out a result: phones, smartwatches, checkouts and traffic lights all count.
+* Computing helps people communicate, solve problems, save time and do things that would be impossible by hand.
+* A **program** is a set of instructions; **programming** is writing them; a **programmer** writes them in a **programming language** such as Python.
+* Computers follow instructions **exactly**, in order. Finding and fixing mistakes is called **debugging**.
+* Almost every industry needs IT skills, for example software developer, cybersecurity analyst, data scientist and AI engineer.
+* Pathways into IT include school subjects, TAFE, university and on-the-job traineeships.
+
+Videos and links
+-----------------
+
+Watch
+~~~~~~
+
+* `What Most Schools Don't Teach (Code.org, 5:44) <https://www.youtube.com/watch?v=nKIu9yen5nc>`_
+* `How Computers Work: What Makes a Computer, a Computer? (Code.org, 5:10) <https://www.youtube.com/watch?v=mCq8-xTH7jA>`_
+
+Useful links
+~~~~~~~~~~~~~
+
+* `Your Career (Australian Government) <https://www.yourcareer.gov.au/>`_
+* `Grok Academy: Information privacy and security <https://groklearning.com/course/cyber-hs-infosec-v2/>`_
+
 Learning intentions
 --------------------
 
@@ -125,6 +150,7 @@ There is more than one way into an IT career.
   Software Engineering, Cyber Security or Data Science.
 * **On the job:** Traineeships, apprenticeships and industry certificates.
 
+
 Activities
 -----------
 
@@ -202,11 +228,8 @@ to find out:
 #. Name one Australian company or organisation that employs people in this job.
 #. Would you like this job? Why or why not?
 
-Good places to start:
-
-* `Your Career (Australian Government) <https://www.yourcareer.gov.au/>`_
-* `Grok Academy: Information privacy and security <https://groklearning.com/course/cyber-hs-infosec-v2/>`_
-  (start the Grok course this week)
+Good places to start: the **Your Career** and **Grok Academy** links in
+`Videos and links`_ at the top of this page. (Start the Grok course this week.)
 
 Challenge
 ----------
